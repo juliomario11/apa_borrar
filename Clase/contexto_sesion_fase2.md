@@ -2,7 +2,7 @@
 
 - Fecha de corte: 2026-12-09. Plazo de entrega en campus: 2026-12-10.
 - Estudiante: Pablo Javier Alejandro Pérez Jiménez.
-- Documento vigente: `Fase 2 Formulacion - Pablo Perez final v4.pdf` (y `.docx`), en la raíz del repositorio.
+- Documento vigente: `Fase 2 Formulacion - Pablo Perez final v5.pdf` (y `.docx`), en la raíz del repositorio. La v4 se conserva como referencia.
 - Hallazgos completos de la revisión: `claude_code/hallazgos_revision_fase2_v4.md`.
 
 ## Qué exige la guía y la rúbrica
@@ -23,13 +23,17 @@
 
 ## Pendientes para el estudiante, en orden de prioridad
 
-1. Confirmar el origen de la Figura 2 con el archivo original y sus metadatos. Si no es una foto real de la sesión, retirarla.
-2. Adjuntar el consentimiento firmado del líder (con cédula y teléfono) y la hoja física de asistencia firmada.
-3. Verificar que el video sea público y funcione. Corregir el enlace en la Tabla 6.
-4. Agregar tabla de contenido con páginas; nombrar programa y tutor en la portada; mencionar la red social X; nombrar la comunidad en la introducción.
-5. Corregir "seis pasos" frente a "cinco pasos", el error de "autorización del tutor" para imágenes y video, y la frase "impresos con imágenes".
-6. Decidir con el tutor si se necesitan gráficos y si los 4 ODS son suficientes.
-7. Revisar en Turnitin antes de entregar.
+- [ ] 1. Confirmar el origen de la Figura 2 con el archivo original y sus metadatos. Figura retirada del v5; queda un espacio en blanco del mismo tamaño para pegar la foto real. Si no es una foto real de la sesión, no pegarla.
+- [ ] 2. Adjuntar el consentimiento firmado del líder (con cédula y teléfono) y la hoja física de asistencia firmada.
+- [ ] 3. Verificar que el video sea público y funcione. Corregir el enlace en la Tabla 6. Enlace sin cambios por decisión del usuario.
+- [x] 4. Agregar tabla de contenido con páginas; nombrar programa y tutor en la portada; mencionar la red social X; nombrar la comunidad en la introducción.
+  - Pendiente dentro del apartado de X: enlaces reales de las publicaciones.
+- [ ] 5. Corregir "seis pasos" frente a "cinco pasos", el error de "autorización del tutor" para imágenes y video, y la frase "impresos con imágenes".
+  - [x] "seis pasos" cambiado a "cinco pasos".
+  - [x] "autorización del tutor" cambiada a "de la lideresa".
+  - [ ] Frase "impresos con imágenes": pendiente confirmar el origen de los paneles.
+- [ ] 6. Decidir con el tutor si se necesitan gráficos y si los 4 ODS son suficientes.
+- [ ] ~~7. Revisar en Turnitin antes de entregar.~~ Omitido por decisión del usuario.
 
 ## Restricciones
 
