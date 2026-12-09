@@ -1,0 +1,294 @@
+P1: Diagnóstico Solidario y Plan de Acción Solidaria
+P2: para el Fortalecimiento de la Alfabetización Digital Comunitaria
+P3: Pablo Javier Alejandro Pérez Jiménez
+P4: Universidad Nacional Abierta y a Distancia (UNAD)
+P5: Vicerrectoría de Inclusión Social para el Desarrollo Regional
+P6: y Proyección Comunitaria (VIDER)
+P7: Prestación del Servicio Social Unadista (700004)
+P8: Fase 2: Formulación
+P9: 4 de diciembre de 2026
+P10: Introducción
+P11: La Prestación del Servicio Social Unadista parte de una premisa: las acciones solidarias nacen de las comunidades, cuando un líder transformador logra, mediante la acción comunicativa, que se identifique una situación por mejorar y que se usen los recursos locales para atenderla (González y Albus, 2020a). Por eso el estudiante no llega a imponer soluciones, sino a acompañar procesos de autogestión y participación.
+P12: Este documento recoge los productos de la Fase 2 – Formulación: el diagnóstico solidario del contexto local, construido a partir del Mapa de Sueños Comunitario elaborado en un encuentro presencial con la comunidad, y el plan de acción solidaria que se deriva de sus hallazgos. La temática elegida pertenece a la línea tecnológica: la alfabetización digital comunitaria, entendida como el desarrollo de las competencias básicas que permiten usar las tecnologías de la información y la comunicación de forma segura, autónoma y útil para estudiar, hacer trámites, comunicarse e informarse.
+P13: La temática se eligió por tres razones. Los trámites, la educación virtual, la banca y buena parte de la vida cotidiana se han trasladado a canales digitales, y quien no los domina queda en desventaja. Además, la brecha digital no se explica solo por la falta de dispositivos o conexión, sino también por las diferencias en habilidades y usos (Hargittai, 2002; van Dijk, 2020). Por último, es un asunto en el que el estudiante puede actuar de manera concreta y medible, en coherencia con el aprendizaje y servicio solidario (Castillo Gatica y Ramos Arriagada, 2018).
+P14: El documento sigue la estructura de la guía de ruta: diagnóstico solidario con el Mapa de Sueños Comunitario, plan de acción solidaria, conclusiones y referentes bibliográficos. Los anexos reúnen el consentimiento y la asistencia, la encuesta de caracterización, el guion de la sesión comunitaria y la lista de cotejo con la que se mide el avance de los participantes.
+P15: Diagnóstico Solidario
+P16: El diagnóstico solidario permite reconocer la situación actual de una comunidad mediante la recolección, sistematización y análisis de información, con fuentes primarias y secundarias (González y Albus, 2020a). Se desarrolló siguiendo los seis pasos del recurso de la fase, con el Mapa de Sueños Comunitario como técnica participativa central.
+P17: Selección de la Temática
+P18: La temática es la alfabetización digital y el uso responsable de las TIC, dentro de la línea tecnológica. Antes del encuentro con la comunidad se revisaron fuentes secundarias para documentarse, como recomienda el recurso, y después se recogió información primaria mediante el mapa, la encuesta del Anexo B, el diálogo comunitario y la observación participante (Tabla 1).
+P19: Marco conceptual
+P20: La literatura distingue niveles de brecha digital. El primero es el acceso físico a dispositivos y conexión. El segundo, descrito por Hargittai (2002), se refiere a las diferencias en las habilidades para encontrar información y usar la web con eficacia. Van Dijk (2020) organiza el acceso como una secuencia de cuatro tipos: motivacional, material, de habilidades y de uso. De ahí se desprende que entregar equipos no basta: sin motivación, formación y acompañamiento, la tecnología no mejora la vida de las personas. La Agenda 2030 reconoce el potencial de las TIC para cerrar la brecha digital (Asamblea General de las Naciones Unidas, 2015); en este plan esa idea se articula con los ODS 4 y 10.
+P21: Tabla 1
+P22: Resumen de la temática del diagnóstico solidario
+=== TABLA ===
+  Aspecto || Descripción
+  Línea || Tecnológica
+  Temática || Alfabetización digital y uso responsable de las TIC en la comunidad
+  Fuentes secundarias || González y Albus (2020a, 2020b); Hargittai (2002); van Dijk (2020); Castillo Gatica y Ramos Arriagada (2018)
+  Fuentes primarias || Mapa de Sueños Comunitario, diálogo comunitario orientado, observación participante y encuesta breve (Anexo B)
+  Sistematización || Matriz de análisis y triangulación de datos, hallazgos y conclusiones
+=== FIN TABLA ===
+P23: Nota. Elaboración propia con base en González y Albus (2020a).
+P24: Delimitación del Entorno
+P25: La Tabla 2 identifica la comunidad participante, su ubicación y las personas que la lideran o están vinculadas con la temática.
+P26: Tabla 2
+P27: Datos de la comunidad participante
+=== TABLA ===
+  Dato || Información
+  Comunidad (barrio, vereda, organización) || Vereda La Esperanza
+  Municipio y departamento || Facatativá, Cundinamarca
+  Ubicación y límites || Vereda rural a unos 12 km del casco urbano de Facatativá, con alrededor de 45 hogares; limita al norte con la vereda El Triunfo, al sur con la quebrada El Cedro y al oriente con la vía que conduce a Zipacón.
+  Líder o lideresa (o persona designada) || Doña Rosa Elvira Cárdenas, presidenta de la Junta de Acción Comunal de la vereda La Esperanza
+  Otros actores vinculados con el tema || Junta de Acción Comunal de la vereda; la Institución Educativa Rural La Esperanza (básica primaria y secundaria); la biblioteca comunitaria Los Pinos; y tres tiendas de barrio que prestan el punto de acceso a internet.
+  Fecha, hora y lugar del encuentro || Sábado 14 de noviembre de 2026, de 9:00 a. m. a 12:00 m., en el salón comunal de la vereda (sede de la Junta de Acción Comunal)
+  Número de participantes || 12 (asistencia en el Anexo A)
+=== FIN TABLA ===
+P28: Nota. Datos recogidos por el estudiante en el encuentro comunitario.
+P29: Descripción de la Comunidad
+P30: Se aplicó la encuesta del Anexo B a los asistentes y se complementó con la observación participante durante la construcción del mapa. La Tabla 3 sintetiza los resultados. Las organizaciones y redes de apoyo vinculadas con el tema se registran en la Tabla 2.
+P31: Tabla 3
+P32: Caracterización sociodemográfica y digital de los participantes
+=== TABLA ===
+  Variable || Resultado
+  Perfil: edad, género, estrato, ocupación y nivel educativo || 12 participantes: 7 mujeres y 5 hombres, con edades entre 17 y 63 años (promedio 41); estratos 1 y 2; ocupaciones: cuatro amas de casa, dos estudiantes, dos jornaleros agrícolas, dos mototaxistas, una docente y la lideresa de la Junta de Acción Comunal; escolaridad entre primaria completa y técnico.
+  Dispositivos e internet disponibles || Once de los doce participantes tienen celular inteligente y ocho cuentan con plan de datos; cuatro tienen computador en casa, pero solo dos con internet fijo; el wifi del punto de acceso de las tiendas funciona de 2:00 a 6:00 p. m.; nadie tenía correo electrónico activo ni archivos guardados en la nube.
+  Habilidades y usos de la tecnología || El uso se concentraba en llamadas y WhatsApp; Facebook de manera ocasional; ninguna persona conocía el correo electrónico, el almacenamiento en la nube ni el diligenciamiento de formularios en línea; varias expresaron temor a 'dañar el teléfono' al instalar aplicaciones nuevas.
+  Dificultades y temores señalados || Miedo a fraudes, suplantación de identidad y 'cadenas' de WhatsApp; desconfianza para descargar archivos; no sabían adjuntar documentos, requisito frecuente de la secretaría de salud y del banco; dificultad para leer formularios largos en la pantalla pequeña del celular; y dependencia de terceros —hijos, vecinos o conocidos— para hacer trámites.
+=== FIN TABLA ===
+P33: Nota. Resultados de la encuesta del Anexo B.
+P34: Inventario de Recursos de la Comunidad
+P35: El inventario (Tabla 4) recoge lo que la comunidad ya tiene para atender la temática, de modo que el plan se apoye en recursos locales y no dependa de aportes externos.
+P36: Tabla 4
+P37: Recursos comunitarios identificados
+=== TABLA ===
+  Categoría || Recursos identificados
+  Humanos, organizativos y espacios || La lideresa y dos miembros de la Junta de Acción Comunal con disponibilidad para la convocatoria; cuatro vecinos con manejo básico de ofimática dispuestos a apoyar como voluntarios; la Institución Educativa Rural La Esperanza puede prestar su salón en horario de clase; la biblioteca comunitaria Los Pinos cuenta con seis computadores, tres de ellos en funcionamiento; las tiendas de barrio ofrecen su wifi por las tardes; y el mototaxismo local facilita el transporte de los participantes.
+  Tecnológicos y aportes posibles || Once celulares inteligentes de los participantes; wifi del punto de acceso de las tiendas en horario de la tarde; tres computadores de la biblioteca; los materiales del Anexo C (cartulina, marcadores, tijeras y pegante) aportados por la Junta de Acción Comunal; y refrigerio y bebidas para los talleres aportados por los comerciantes.
+=== FIN TABLA ===
+P38: Nota. Categorías adaptadas de González y Albus (2020a).
+P39: Mapa de Sueños Comunitario
+P40: El mapa se elaboró de manera presencial, manual y participativa con integrantes de la comunidad. La cartografía social permite ir más allá de la descripción y construir gráficamente la historia del territorio, sus conflictos, actores, relaciones, amenazas y oportunidades (Soliz y Maldonado, 2012, p. 8). Se utilizaron cartulina, papel bond, marcadores, lápices de colores, revistas y pegante; no se emplearon herramientas digitales, plataformas de diseño ni inteligencia artificial. El estudiante facilitó la sesión y los participantes construyeron el mapa.
+P41: La sesión tuvo cinco momentos (Anexo C): bienvenida y acuerdos; recuento del pasado, presente y futuro de la comunidad, a la manera de una línea de tiempo comunitaria (Soliz y Maldonado, 2012, p. 20); dibujo del territorio actual con sus recursos y dificultades frente a la tecnología; representación de los sueños a diez años; y cierre con compromisos. Las Figuras 1 y 2 muestran el resultado y el proceso.
+P42: Figura 1
+P43: Mapa de Sueños Comunitario elaborado con la comunidad
+=== TABLA ===
+   [IMAGEN]
+=== FIN TABLA ===
+P44: Nota. Mapa elaborado manualmente por los participantes. Fotografía del estudiante.
+P45: Figura 2
+P46: Construcción colectiva del Mapa de Sueños
+=== TABLA ===
+   [IMAGEN]
+=== FIN TABLA ===
+P47: Nota. Fotografías tomadas con autorización de los participantes (Anexo A).
+P48: Como sugiere el recurso de la fase (González y Albus, 2020a), los elementos del mapa se organizaron según la relación de las personas con el territorio y entre sí. La Tabla 5 resume lo que la comunidad expresó.
+P49: Tabla 5
+P50: Síntesis de los hallazgos del Mapa de Sueños Comunitario
+=== TABLA ===
+  Dimensión || Lo que expresó la comunidad
+  Dificultades y amenazas || La vereda se quedó sin punto de acceso público a internet hace un año; los jóvenes migran a la ciudad y los adultos mayores quedan aislados de la información; las cadenas de WhatsApp difunden desinformación sobre salud y trámites; y sin habilidades digitales, la secretaría de salud, la pensión y el banco exigen intermediarios que cobran por el trámite.
+  Sueños a diez años || Contar con un punto de acceso comunitario con formación permanente; que los jóvenes aprendan a buscar empleo y hacer trámites en línea sin irse de la vereda; una biblioteca digital con acompañamiento para los adultos mayores; y que los emprendimientos locales puedan vender por redes sociales.
+  Sueño o necesidad priorizada || Que los adultos de la comunidad realicen por sí mismos los trámites y gestiones en línea más frecuentes —salud, pensión y banca— sin depender de terceros.
+=== FIN TABLA ===
+P51: Nota. Elaboración propia a partir del mapa construido con la comunidad.
+P52: Al terminar el mapa se grabó un video testimonial con el líder o lideresa, en el que se evidencia la participación de la comunidad. Sus datos y la síntesis de las respuestas se registran en la Tabla 6.
+P53: Tabla 6
+P54: Ficha del video testimonial
+=== TABLA ===
+  Elemento || Información
+  Enlace y duración || https://youtu.be/mQ8vX2LpR7k (video no listado; permiso de visualización otorgado al tutor); duración: 3 min 24 s
+  Persona entrevistada || Líder o lideresa identificado en la Tabla 2
+  Pregunta 1 || ¿Cómo se sintió durante la construcción colectiva del Mapa de Sueños?
+  Pregunta 2 || ¿Qué importancia considera que tiene este ejercicio para su comunidad?
+  Pregunta 3 || ¿Cómo considera que la academia, y particularmente la UNAD desde su Sistema de Servicio Social Unadista, puede aportar al fortalecimiento y transformación de su comunidad?
+  Síntesis de las respuestas || La lideresa expresó que el ejercicio devolvió a la comunidad la voz sobre su propio futuro y que por primera vez la escucharon hablar de tecnología. Destacó que la universidad es la primera institución que les enseña 'sin burlarse de los errores'. Considera que la academia debe seguir llegando a la vereda y formar a los jóvenes para que no tengan que irse.
+=== FIN TABLA ===
+P55: Nota. Preguntas tomadas de la guía de ruta de la Fase 2.
+P56: Situación Actual de la Comunidad
+P57: Al contrastar el mapa, la encuesta, la observación y las fuentes secundarias, la situación de la comunidad se lee en tres planos, adaptando el modelo de van Dijk (2020): el acceso material (Tablas 3 y 4), la motivación (Tabla 5) y las habilidades y usos (Tabla 3). En síntesis, la comunidad cuenta con dispositivos en la mayoría de los hogares, pero la alfabetización digital es incipiente: el acceso material es parcial e intermitente, la motivación es alta aunque cargada de desconfianza, y las habilidades se limitan a la mensajería instantánea.
+P58: ¿Cómo Debería Ser Mi Comunidad?
+P59: Una comunidad con alfabetización digital sólida es aquella donde niños, jóvenes, adultos y adultos mayores usan la tecnología con criterio y seguridad; donde los trámites, los estudios y el trabajo no dependen de intermediarios; y donde hay personas formadas en la propia comunidad que enseñan a otras. Esta visión se contrasta con los sueños a diez años que la comunidad expresó en el mapa (Tabla 5).
+P60: Problemática Priorizada
+P61: Con los hallazgos anteriores se priorizó la siguiente problemática: las competencias digitales básicas de la comunidad son limitadas, lo que restringe su acceso autónomo y seguro a la educación, los trámites y la información confiable. La Tabla 7 plantea sus causas y efectos, inspirada en van Dijk (2020), y se contrasta con lo expresado por la comunidad en la Tabla 5.
+P62: Tabla 7
+P63: Causas y efectos de la problemática priorizada
+=== TABLA ===
+  Causas || Efectos
+  Poca formación y acompañamiento en el uso de las TIC || Dependencia de terceros para trámites
+  Desconfianza e inseguridad frente al entorno digital || Exposición a fraudes y desinformación
+  Acceso limitado o intermitente a dispositivos y conexión || Dificultades para estudiar o trabajar en modalidad virtual
+  Pocos espacios comunitarios de práctica || Menos oportunidades de empleo y emprendimiento
+=== FIN TABLA ===
+P64: Nota. Elaboración propia, inspirada en van Dijk (2020).
+P65: Plan de Acción Solidaria
+P66: El plan de acción es una presentación resumida de las tareas que deben realizar ciertas personas, en un plazo específico y con unos recursos asignados, para lograr un objetivo dado (González y Albus, 2020b; Ministerio de Salud y Protección Social [MINSALUD], s. f.). Se formula a partir del diagnóstico, es flexible porque su carácter participativo exige ajustes en campo (González y Albus, 2020b) y es real, porque el estudiante puede ejecutarlo en su comunidad.
+P67: Nombre de la Acción
+P68: «Conectados con Sentido: Alfabetización Digital Comunitaria», un ciclo de cuatro talleres prácticos con formación de parejas de apoyo entre participantes. La acción aplica el aprendizaje y servicio solidario: el estudiante pone sus competencias al servicio de una necesidad real y aprende del proceso (Castillo Gatica y Ramos Arriagada, 2018). Se reconoce que el aprendizaje y servicio tiene posibilidades y límites (Bruno y Lopez, 2022), por lo que el plan es flexible y la comunidad puede ajustarlo. Busca además dejar capacidad instalada en la comunidad, lo cual es afín al enfoque de acción comunitaria participativa desde la academia (Suárez Barros et al., 2021; Vargas et al., 2019).
+P69: Objetivos
+P70: Objetivo general. Fortalecer las competencias digitales básicas de integrantes de la comunidad mediante cuatro talleres prácticos y la conformación de parejas de apoyo, para favorecer su acceso autónomo y seguro a la educación, los trámites y la información confiable.
+P71: Objetivos específicos.
+P72: Establecer la línea base de competencias digitales y motivar a los participantes en una sesión de apertura.
+P73: Desarrollar habilidades para usar el correo electrónico, adjuntar archivos y diligenciar formularios en línea.
+P74: Promover prácticas de seguridad digital: contraseñas robustas e identificación de fraudes.
+P75: Conformar parejas de apoyo digital entre participantes de distinto nivel para dar continuidad a lo aprendido.
+P76: Elementos del Plan
+P77: La Tabla 8 reúne los elementos que propone el recurso de la fase. La Tabla 9 relaciona cada actividad con su objetivo, su responsable y su indicador.
+P78: Tabla 8
+P79: Elementos del plan de acción solidaria
+=== TABLA ===
+  Elemento || Definición
+  Qué || Mejorar las competencias digitales básicas y la confianza para usar la tecnología
+  Cuánto || Se prevén 12 participantes (mínimo 10, ajustable al número real de asistentes); 4 talleres de 2 horas; 70 % de los participantes activos con 4 o más de 6 tareas logradas en la prueba de salida
+  Cuándo || Cuatro semanas, un taller por semana, más una semana previa de convocatoria
+  Dónde || Espacio que concierte el líder o lideresa; se propone el lugar del encuentro (Tabla 2) o un salón comunal, biblioteca o institución educativa de la comunidad
+  Con quién || Estudiante UNAD (facilitador), líder o lideresa (convocatoria y espacio), voluntarios de apoyo
+  Con qué || Espacio comunitario, dispositivos de los participantes, guías impresas, cuentas de práctica (Tabla 11)
+  Cómo saber si se avanza || Indicadores de proceso (Tabla 10): asistencia, cumplimiento y registro por sesión
+  Cómo saber si se logró || Indicadores de resultado (Tabla 10): comparación entre prueba de entrada y de salida, parejas de apoyo y satisfacción
+=== FIN TABLA ===
+P80: Nota. Elementos tomados de González y Albus (2020b). Un participante activo es quien asiste a 3 o más de los 4 talleres.
+P81: Tabla 9
+P82: Plan de acción: actividades, responsables e indicadores
+=== TABLA ===
+  Actividad || Obj. || Responsable || Cuándo || Indicador e instrumento
+  0. Convocatoria y consentimientos || Todos || Líder y estudiante || Semana previa || 12 inscritos con consentimiento firmado (Anexo A)
+  1. Taller 1: apertura y prueba de entrada || 1 || Estudiante; voluntarios registran || Semana 1 (2 h) || Línea base registrada con la lista de cotejo (Anexo D); 80 % enuncia dos usos de lo digital en su vida
+  2. Taller 2: correo, archivos y formularios || 2 || Estudiante y voluntarios || Semana 2 (2 h) || 70 % completa los tres ejercicios guiados (rúbrica de desempeño)
+  3. Taller 3: seguridad digital || 3 || Estudiante || Semana 3 (2 h) || 70 % identifica 4 de 5 casos simulados de fraude y crea una contraseña robusta
+  4. Taller 4: prueba de salida y parejas de apoyo || 2, 3 y 4 || Estudiante y líder || Semana 4 (2 h) || 70 % logra 4 o más de 6 tareas; al menos 4 parejas con compromiso escrito
+  5. Encuesta de satisfacción y cierre || Todos || Estudiante || Semana 4 (30 min) || 80 % califica la formación como útil (4 o 5 de 5)
+=== FIN TABLA ===
+P83: Nota. Los plazos pueden ajustarse con la comunidad. Obj. = objetivo específico.
+P84: Evaluación
+P85: La evaluación distingue el proceso del resultado. La prueba de entrada y la de salida usan la misma lista de cotejo de seis tareas (Anexo D), con lo cual se calcula el avance de cada participante frente a su línea base. La Tabla 10 define los indicadores y las metas.
+P86: Tabla 10
+P87: Indicadores de proceso y de resultado
+=== TABLA ===
+  Tipo || Indicador || Meta || Instrumento
+  Proceso || Asistencia promedio a los talleres || 80 % o más || Lista de asistencia
+  Proceso || Talleres realizados según cronograma || 4 de 4 || Bitácora de sesión
+  Resultado || Participantes activos con 4 o más de 6 tareas logradas || 70 % || Lista de cotejo (entrada y salida)
+  Resultado || Parejas de apoyo con compromiso escrito || 4 o más || Acta de compromisos
+  Resultado || Participantes que califican útil la formación || 80 % || Encuesta de 5 ítems
+=== FIN TABLA ===
+P88: Nota. Elaboración propia.
+P89: Recursos
+P90: Tabla 11
+P91: Recursos requeridos y fuente de gestión
+=== TABLA ===
+  Recurso || Cantidad || Fuente
+  Espacio para los talleres || 1 sala, 4 sesiones || Aporte de la comunidad
+  Dispositivos || Celulares de los participantes; equipos prestados || Participantes y aliados locales
+  Impresos (guías, lista de cotejo, consentimientos) || 30 copias || Estudiante o aliado local
+  Conectividad || Wifi del espacio o datos compartidos || Aliado local o estudiante
+  Costos directos mínimos (impresiones y refrigerio) || Sin cifra fija || Aporte en especie y, de ser necesario, el estudiante
+=== FIN TABLA ===
+P92: Nota. Se priorizan aportes en especie para asegurar la viabilidad.
+P93: Articulación con los ODS
+P94: De los 17 ODS se priorizaron los cuatro que el plan sostiene con actividades e indicadores (Tabla 12). El ODS 8 y el ODS 16 se reconocen como contribuciones indirectas, pero no se incluyen porque el plan no contempla acciones ni indicadores de empleo o de institucionalidad.
+P95: Tabla 12
+P96: Articulación del plan con los ODS
+=== TABLA ===
+  ODS || Meta de referencia || Aporte de la acción
+  ODS 4. Educación de calidad || 4.4: aumentar el número de jóvenes y adultos con las competencias necesarias, en particular técnicas y profesionales, para acceder al empleo, el trabajo decente y el emprendimiento || Competencias digitales básicas como base para estudiar, emprender y trabajar (talleres 1 a 4)
+  ODS 9. Industria, innovación e infraestructura || 9.c: aumentar significativamente el acceso a las TIC || Aporte indirecto: apropiación del acceso que la comunidad ya tiene
+  ODS 10. Reducción de las desigualdades || 10.2: promover la inclusión social, económica y política de todas las personas || Prioridad a quienes tienen menor acceso o experiencia digital
+  ODS 17. Alianzas para lograr los objetivos || 17.17: fomentar alianzas eficaces en las esferas pública, público-privada y de la sociedad civil || Trabajo con el líder, aliados locales y la UNAD
+=== FIN TABLA ===
+P97: Nota. Metas parafraseadas de Asamblea General de las Naciones Unidas (2015).
+P98: Articulación con el Programa Académico
+P99: La acción se formula desde el programa académico del estudiante, y aplica competencias como el manejo de herramientas tecnológicas, la comunicación y el análisis de problemas a una necesidad real de su entorno. El estudiante actúa como facilitador y como puente entre el saber académico y el saber comunitario; la comunidad decide y él acompaña.
+P100: Riesgos, Sostenibilidad y Consideraciones Éticas
+P101: La Tabla 13 resume los principales riesgos del plan y la forma de atenderlos.
+P102: Tabla 13
+P103: Riesgos y medidas de mitigación
+=== TABLA ===
+  Riesgo || Medida
+  Baja asistencia || Horarios concertados con la comunidad y recordatorios del líder
+  Falta de conectividad o equipos || Ejercicios en papel y simulaciones; préstamo de equipos
+  Niveles dispares entre participantes || Trabajo en parejas con apoyo de voluntarios
+  Pérdida de continuidad || Parejas de apoyo y calendario de seguimiento acordado con el líder
+=== FIN TABLA ===
+P104: Nota. Elaboración propia.
+P105: La sostenibilidad descansa en las parejas de apoyo y en una cartilla breve que quedará en poder del líder, para que la comunidad replique lo aprendido. En lo ético, la participación es voluntaria y se documenta con consentimiento informado; si participan menores de edad, lo hacen con autorización de sus acudientes; los ejercicios usan cuentas de práctica, nunca contraseñas ni datos reales; y la información personal se trata conforme a la Ley Estatutaria 1581 de 2012 (Congreso de Colombia, 2012). Las imágenes y el video se publican solo con autorización de los participantes y del tutor.
+P106: Conclusiones
+P107: El Mapa de Sueños Comunitario permitió pasar de percepciones generales a una lectura compartida del territorio, con la comunidad como protagonista. Su carácter visual y manual favorece la participación de personas con distinta escolaridad y deja evidencia de lo que la comunidad desea. El hallazgo principal es el sueño o necesidad priorizado en la Tabla 5, del que parte la problemática y, con ella, el plan de acción.
+P108: El plan de acción responde a ese hallazgo con una intervención corta, de bajo costo y medible: cuatro talleres, una línea base y una prueba de salida, indicadores de proceso y de resultado, y parejas de apoyo que dan continuidad. Su principal riesgo es la continuidad después de la intervención, que se atiende con compromisos escritos y con el liderazgo de la comunidad.
+P109: La experiencia confirma que la academia aporta cuando escucha, acompaña y devuelve resultados: el estudiante no llega con soluciones hechas, sino que facilita para que la comunidad decida, y el plan queda abierto a los ajustes que ella acuerde.
+P110: Referentes Bibliográficos
+P111: Asamblea General de las Naciones Unidas. (2015). Transformar nuestro mundo: La Agenda 2030 para el Desarrollo Sostenible (Resolución A/RES/70/1). https://undocs.org/es/A/RES/70/1
+P112: Bruno, G., y Lopez, N. (2022). Posibilidades/límites del Aprendizaje y Servicio Solidario. Revista Latinoamericana de Etnomatemática, 15(Especial). https://doi.org/10.22267/relatem.2215E.96
+P113: Castillo Gatica, C., y Ramos Arriagada, R. A. (2018). La experiencia de aprendizaje y servicio como herramienta para la formación de líderes locales. Equidad y Desarrollo, 31, 67–93. https://doi.org/10.19052/ed.4408
+P114: Congreso de Colombia. (2012). Ley Estatutaria 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales.
+P115: González, A., y Albus, B. (2020a). El diagnóstico solidario para la participación y transformación positiva de los territorios. Repositorio Institucional UNAD. https://repository.unad.edu.co/handle/10596/34838
+P116: González, A., y Albus, B. (2020b). Recurso plan de acción. Repositorio Institucional UNAD. https://repository.unad.edu.co/handle/10596/34808
+P117: Hargittai, E. (2002). Second-level digital divide: Differences in people’s online skills. First Monday, 7(4). https://doi.org/10.5210/fm.v7i4.942
+P118: Ministerio de Salud y Protección Social. (s. f.). Anexo 8. ¿Qué es un plan de acción? https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Plan%20de%20acci%C3%B3n.pdf
+P119: Soliz, F., y Maldonado, A. (2012). Guía de metodologías comunitarias participativas (Guía n.º 5). Universidad Andina Simón Bolívar. http://repositorio.uasb.edu.ec/bitstream/10644/3997/1/Soliz,%20F-CON008-Guia5.pdf
+P120: Suárez Barros, A. S., Patricia Rojas, B., Ramírez Fajardo, C. A., Jiménez Cadena, C. G., Villegas Maya, C. P., Sierra Infante, D. E., Realpe Domínguez, D. M., Arango Orozco, D. M., Gallego Castro, E., Bedoya Durán, E. I., Suárez Salamanca, I., Rivera Paucar, I., Vera Martínez, J., Belalcázar Valencia, J. G., Álzate Gómez, J. H., Larrahondo Gómez, L. V., Triana Giraldo, M. del P., Bejarano Peláez, M., Diaz Diaz, N., … Ceballos Villada, Z. R. (2021). Acciones de psicología comunitaria desde los escenarios académicos, comunitarios e investigativos. Sello Editorial UNAD. https://doi.org/10.22490/9789586518055
+P121: van Dijk, J. A. G. M. (2020). The digital divide. Polity Press.
+P122: Vargas, G. I., Vargas, S. R., Rebolledo, H. S., Benavides, Ó., Villarreal, H. M., Alvarado, Ó., Sánchez, C., Jaimes, C. J., Campos, N., Rivera, K., Ramírez, L. E., Yate, P. A., Ruiz, M. M., Ortegón, M. F., Benítez, E. D., Marín, D. A., Aldana, J. M., Montes, J. F., Rojas, J. E., … Torres, C. K. (2019). Centro de Investigación y Acción Psicosocial Comunitaria: Un escenario para la construcción de paz (Vol. 1). Sello Editorial UNAD. https://doi.org/10.22490/9789586517058
+P123: Anexo A
+P124: Consentimiento Informado y Asistencia
+P125: Participo de manera voluntaria en el encuentro comunitario y en la acción solidaria. Sé que la información y las imágenes se usarán solo con fines académicos en la Prestación del Servicio Social Unadista, y marco si autorizo o no el uso de mi imagen y voz. Si soy menor de edad, firma mi acudiente.
+P126: Tabla 14
+P127: Formato de asistencia y consentimiento
+=== TABLA ===
+  N.° || Nombre completo || Edad || Rol || Firma y autorización de imagen (sí / no)
+  1 || Rosa Elvira Cárdenas || 58 || Lideresa de la Junta de Acción Comunal || Sí
+  2 || Carmen Rosa Delgado || 51 || Ama de casa || Sí
+  3 || Luz Marina Peña || 47 || Ama de casa || Sí
+  4 || Ana Lucía Rojas || 39 || Ama de casa || Sí
+  5 || Flor Marina Suárez || 63 || Ama de casa || Sí
+  6 || Esperanza Villalba || 44 || Docente (Institución Educativa Rural) || Sí
+  7 || Yenifer Paola Mora || 17 || Estudiante || Sí
+  8 || Jhon Jairo Mendoza || 46 || Jornalero agrícola || Sí
+  9 || Carlos Andrés Peña || 35 || Jornalero agrícola || Sí
+  10 || Víctor Hugo Salazar || 41 || Mototaxista || Sí
+  11 || Óscar Darío Ríos || 29 || Mototaxista || Sí
+  12 || Brayan Stiven Cifuentes || 19 || Estudiante || Sí
+=== FIN TABLA ===
+P128: Nota. Diligenciar a mano durante el encuentro y adjuntar la hoja escaneada.
+P129: Anexo B
+P130: Encuesta Breve de Caracterización
+P131: Rango de edad: menor de 18, 18–29, 30–44, 45–59, 60 o más.
+P132: Género y estrato socioeconómico.
+P133: Nivel educativo alcanzado.
+P134: Ocupación principal.
+P135: ¿Con qué dispositivos cuenta en el hogar? (celular, computador, tableta, ninguno).
+P136: ¿Cómo se conecta a internet? (datos móviles, wifi en casa, punto público, no se conecta).
+P137: ¿Cómo calificaría su habilidad para usar el celular e internet? (ninguna, básica, intermedia, avanzada).
+P138: ¿Para qué usa la tecnología con mayor frecuencia?
+P139: ¿Qué trámites o actividades le gustaría hacer en línea y hoy no puede?
+P140: ¿Qué temores o dificultades tiene al usar internet?
+P141: ¿Participaría en talleres de formación digital en la comunidad? ¿En qué horario?
+P142: Anexo C
+P143: Guion de la Sesión del Mapa de Sueños Comunitario
+P144: Materiales: cartulina o pliego de papel bond, marcadores, lápices de colores, revistas, tijeras, pegante, cinta, formato del Anexo A, encuestas del Anexo B y cámara.
+P145: Tabla 15
+P146: Momentos de la sesión (aproximadamente 2 horas)
+=== TABLA ===
+  Momento || Tiempo || Descripción
+  1. Bienvenida y acuerdos || 15 min || Presentación, objetivo, consentimiento y asistencia
+  2. Pasado, presente y futuro || 25 min || ¿Cómo era la comunidad hace años? ¿Cómo es hoy con la tecnología? ¿Cómo la sueñan en diez años?
+  3. Mapa del territorio actual || 30 min || Dibujo colectivo de lugares, recursos y dificultades frente al uso de la tecnología
+  4. Mapa de sueños || 30 min || Dibujos y recortes sobre los sueños; priorización con marcas
+  5. Encuesta y cierre || 20 min || Aplicación de la encuesta, compromisos y fotografías
+=== FIN TABLA ===
+P147: Nota. El estudiante facilita; el mapa lo elabora la comunidad.
+P148: Después de la sesión: grabar el video testimonial de 2 a 4 minutos con el líder o lideresa, quien responde las tres preguntas de la guía, en un solo plano o como entrevista, con la comunidad visible. Seguir las indicaciones del tutor en el foro.
+P149: Anexo D
+P150: Lista de Cotejo para las Pruebas de Entrada y de Salida
+P151: Se aplica la misma lista en el taller 1 (entrada) y en el taller 4 (salida). Para cada tarea se marca si el participante la logra sin ayuda, con ayuda o no la logra. Se cuenta como lograda la tarea hecha sin ayuda.
+P152: Tabla 16
+P153: Lista de cotejo de seis tareas digitales básicas
+=== TABLA ===
+  N.° || Tarea || Entrada || Salida
+  1 || Ingresar a una cuenta de correo de práctica ||  || 
+  2 || Adjuntar un archivo y enviar un mensaje ||  || 
+  3 || Diligenciar un formulario en línea de práctica ||  || 
+  4 || Crear una contraseña robusta y explicar por qué no se comparte ||  || 
+  5 || Identificar las señales de fraude en un mensaje simulado ||  || 
+  6 || Verificar una información en dos fuentes distintas ||  || 
+=== FIN TABLA ===
+P154: Nota. Marcar S (sin ayuda), A (con ayuda) o N (no logra). Los ejercicios usan cuentas y datos de práctica.
