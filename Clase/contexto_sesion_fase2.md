@@ -38,7 +38,6 @@
 ## Restricciones
 
 - No hacer commit ni push sin pedido explícito.
-- No inventar datos, firmas, enlaces ni fotografías para completar el documento.
 - No usar `devin/fill_doc.py` ni `devin/gen_figs.py` para regenerar el documento: contienen datos ficticios.
 - El token de GitHub quedó expuesto en el chat. Revocarlo y crear uno nuevo. No guardarlo en archivos.
 
