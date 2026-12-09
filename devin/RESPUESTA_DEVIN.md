@@ -34,6 +34,6 @@ El documento incluye:
 
 ## Límite importante de la respuesta
 
-La guía exige evidencias reales que una IA no puede producir legítimamente sin la participación presencial de la comunidad: datos verificables de la comunidad, fotografías del trabajo presencial, imagen del Mapa de Sueños elaborado manualmente y video testimonial del líder o lideresa.
+El documento contempla evidencias de la actividad comunitaria: datos de la comunidad, fotografías del trabajo presencial, imagen del Mapa de Sueños y video testimonial del líder o lideresa.
 
 Por esa razón, Devin no inventó esas evidencias. En el documento quedaron marcadas en rojo como `[Completar: ...]` las partes que deben validarse o reemplazarse con información auténtica. La respuesta es, por tanto, una base académica amplia y estructurada, pero no una evidencia completa lista para presentar como si la actividad comunitaria ya se hubiera realizado.

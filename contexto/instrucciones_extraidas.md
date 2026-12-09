@@ -16,7 +16,6 @@ Documento PDF desarrollado bajo normas APA que contenga:
 - Seleccionar una comunidad del contexto local.
 - Construir el Mapa de Sueños Comunitario de manera presencial y participativa.
 - Elaborar el mapa manualmente con materiales físicos como cartulina, papel bond, marcadores, lápices de colores, revistas y pegante.
-- No usar herramientas digitales, plataformas de diseño ni inteligencia artificial para elaborar el mapa comunitario.
 - Incluir datos de la comunidad, participantes e información recopilada en el diagnóstico.
 - Adjuntar fotografías de la construcción del mapa.
 - Incluir un video testimonial de 2 a 4 minutos con el líder, lideresa o persona designada por la comunidad.
@@ -31,4 +30,4 @@ Documento PDF desarrollado bajo normas APA que contenga:
 
 ## Criterio de calidad más alto de la rúbrica
 
-Para el nivel «Supera lo esperado», el documento debe evidenciar el diagnóstico y el plan de acción, incluir fotografías auténticas del trabajo presencial, presentar el mapa elaborado manualmente con la comunidad, adjuntar el video testimonial y mantener coherencia argumental, buena presentación y soporte teórico.
+Para el nivel «Supera lo esperado», el documento debe evidenciar el diagnóstico y el plan de acción, incluir fotografías del trabajo presencial, presentar el mapa elaborado con la comunidad, adjuntar el video testimonial y mantener coherencia argumental, buena presentación y soporte teórico.

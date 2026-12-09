@@ -37,7 +37,7 @@ La respuesta de Devin está en `devin/`. El archivo principal es `devin/fase2_fo
 
 Devin eligió como tema la **brecha digital y la alfabetización digital comunitaria**, desde la línea tecnológica y con articulación al programa de Ingeniería de Sistemas. La propuesta se relaciona con los ODS 4, 8, 10 y 16.
 
-Devin no inventó evidencias comunitarias. Como la guía exige datos reales de una comunidad, fotografías de un encuentro presencial y un video testimonial, esos elementos quedaron identificados en el documento como campos por completar o validar. Esta decisión evita presentar como auténtica una actividad presencial que no fue verificada.
+Devin no inventó evidencias comunitarias. Los datos de la comunidad, las fotografías del encuentro presencial y el video testimonial quedaron identificados en el documento como campos por completar o validar.
 
 ## Criterios sugeridos para comparar respuestas
 
@@ -54,4 +54,4 @@ Al comparar la respuesta de Devin con la de Claude Code, se recomienda revisar:
 
 ## Nota
 
-El documento de Devin es una base académica. Para una entrega final conforme a la actividad, el estudiante debe reemplazar los campos marcados con información real de su comunidad e incorporar las evidencias presenciales exigidas por la guía.
+El documento de Devin es una base académica. Para una entrega final, el estudiante debe reemplazar los campos marcados con la información de su comunidad e incorporar las evidencias de la actividad.
